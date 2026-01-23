@@ -1,0 +1,65 @@
+
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: sans-serif;
+}
+
+ .favoritos{
+  margin-top: 20px; 
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  font-size: 20px;
+  font-weight: bold;
+  color: #121212;
+ }
+
+ .favoritos h1{
+  margin-bottom: 10px;
+  font-weight: bold;
+ }
+
+  .favoritos ul{
+    width: 720px;
+  }
+
+  .favoritos li{
+    margin-bottom: 10px;
+  }
+
+  .favoritos ul li{
+    list-style: none;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 15px;
+    border-radius: 4px;
+    cursor: pointer;
+  }
+
+  .favoritos a{
+    text-decoration: none;
+    font-size: 15px;
+    font-weight: bold;
+    cursor: pointer;
+    margin-right: 10px;
+  }
+
+  .favoritos button{
+    border: none;
+    cursor: pointer;
+    font-size: 15px;
+    font-weight: bold;
+    border-radius: 4px;
+    padding: 5px 10px;
+    margin-left: 10px;
+    transition: 0.5s;
+  }
+
+  .favoritos button:hover{
+    background-color: #121212;
+    color: white;
+  }

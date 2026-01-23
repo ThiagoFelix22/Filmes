@@ -1,0 +1,44 @@
+
+*{
+  margin: 0;
+  padding : 0;
+  box-sizing: border-box;
+  font-family: sans-serif;
+}
+
+
+ .erro{
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+  margin-top: 20px;
+  font-size: 20px;
+  font-weight: bold;
+  color:black;
+ }
+
+ .erro h1{
+  margin-bottom: 10px;
+  font-weight: bold;
+ }
+
+  .erro a{
+    text-decoration: none;
+    cursor: pointer;
+    margin-top: 10px;
+    font-size: 20px;
+    font-weight: bold;
+    color: white;
+    border: 2px solid;
+    padding: 10px 20px;
+    border-radius: 6px;
+    background-color: black;
+    height: 100%;
+    transition: 0.4s;
+  }
+
+  .erro a:hover{
+    background-color: white;
+    color: black;
+  }
