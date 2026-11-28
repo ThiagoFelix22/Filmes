@@ -14,7 +14,7 @@ function Filme(){
 
   useEffect(()=>{
     async function loadFilmes(){
-      const response = await api.get(`movie/${id}`, {
+      await api.get(`movie/${id}`, {
         params: {
           api_key: 'a51d277bb70f43a5b89b2f9f81e6c6bb',
           language: 'pt-BR',
@@ -75,7 +75,7 @@ function Filme(){
       <div className="button">
         <button onClick={salvarfilme}>Salvar</button>
         <button>
-          <a target="_blank" href={`https://youtube.com/results?search_query=${filme.title} Trailer`}>Trailer</a>
+          <a target="_blank" rel="noreferrer" href={`https://youtube.com/results?search_query=${filme.title} Trailer`}>Trailer</a>
         </button>
       </div>
 
